@@ -1090,7 +1090,80 @@
       display:none;
     }
   .mobile-nav .course-nav-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:6px 16px 16px}.mobile-nav .course-nav-item{display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 4px;border:1.5px solid #e0e0e0;border-radius:12px;font-size:0.78rem;font-weight:700;color:#555;background:#fff;text-decoration:none}.mobile-nav .course-nav-item.active,.mobile-nav .course-nav-item:hover{border-color:#2e7d32;color:#2e7d32;background:#e8f5e9}.mobile-nav .course-nav-item img{width:56px;height:56px;border-radius:10px;object-fit:cover}@media(min-width:769px){.mobile-nav{left:auto;right:24px;width:340px;border-radius:0 0 14px 14px}}
-</style>
+.faq { background: #fff; }
+.faq-list { max-width: 800px; margin: 0 auto; }
+.faq-item { border: 1.5px solid #e8e8e8; border-radius: 12px; margin-bottom: 10px; overflow: hidden; background: #fff; }
+.faq-item summary { cursor: pointer; padding: 14px 16px; list-style: none; display: flex; align-items: center; gap: 8px; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::before { content: 'Q'; flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; background: var(--green); color: #fff; font-weight: 900; font-size: 0.8rem; display: flex; align-items: center; justify-content: center; }
+.faq-item summary h3 { margin: 0; font-size: 0.98rem; font-weight: 800; color: #222; line-height: 1.5; }
+.faq-item[open] summary { border-bottom: 1px solid #f0f0f0; }
+.faq-item p { padding: 12px 16px 16px 48px; font-size: 0.92rem; line-height: 1.8; color: #555; margin: 0; text-align: left; }
+.faq-updated { text-align: center; font-size: 0.8rem; color: #999; margin-top: 16px; }</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "약손건강목동마사지는 어디에 있나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "서울 양천구 오목로 335, 3층(지번 목동 406-22)에 있습니다. 5호선 오목교역 1번 출구에서 왼쪽으로 40m, 편비어킹 호프 건물 3층으로 도보 1분 거리입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "영업시간과 예약 방법이 궁금해요.",
+      "acceptedAnswer": { "@type": "Answer", "text": "매일 오전 10시부터 밤 11시 50분까지 영업합니다. 예약제로 운영되니 네이버예약 또는 전화(010-9773-9507, 0507-1385-9507)로 미리 예약해 주세요." }
+    },
+    {
+      "@type": "Question",
+      "name": "목동마사지 가격은 얼마인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "통증관리 60분 기준 회원가 60,000원(일반가 66,000원)부터 시작합니다. 인기 코스인 통증관리 전신+다리 90분은 회원가 80,000원, 아로마 후면 60분은 회원가 70,000원, VIP 피로회복 150분은 회원가 150,000원입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "처음 방문하는데 어떤 코스가 좋을까요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "목·어깨가 자주 뭉치는 직장인이라면 통증관리 60분, 온몸이 무겁고 피곤하다면 통증관리 전신+다리 90분을 많이 선택하십니다. 붓기와 순환이 고민이라면 아로마 관리, 오래 서 있거나 걷는 분이라면 발관리가 포함된 코스를 추천합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "가족이나 연인과 함께 받아도 되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "네. 전원 여성 관리사가 근무하는 건전 마사지샵으로 부모님, 자녀, 부부, 연인이 함께 많이 찾으십니다. 프라이빗한 1인실과 함께 받을 수 있는 3인실을 모두 갖추고 있습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "압 세기나 집중 부위를 조절할 수 있나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "방문 시 상담을 통해 아픈 부위, 집중 부위, 압의 세기를 정한 뒤 시작합니다. 마사지 중에도 관리사가 계속 확인하며 조절해 드립니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "수험생이나 무용 전공 학생도 받을 수 있나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "네. 두통, 어깨 뭉침, 거북목, 하체 부종을 중점 관리하는 수험생 마사지 코스(60분·90분)가 있습니다. 무용·발레·체육처럼 몸을 많이 쓰는 학생들의 근육 피로와 종아리 통증도 집중 케어합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "임산부나 출산 후에도 받을 수 있나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "원장님이 직접 하는 산전 아로마 관리(60·90·120분)와 산후 아로마 관리(90·120분)가 있습니다. 상황에 맞춰 자세와 압을 조절하므로 전화로 예약하며 상태를 미리 말씀해 주세요." }
+    },
+    {
+      "@type": "Question",
+      "name": "마사지 이용권을 선물할 수 있나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "네. 마사지 이용권을 판매하고 있어 부모님, 수험생 자녀, 지인에게 건강을 선물하기 좋습니다. 자세한 내용은 전화로 문의해 주세요." }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "목동마사지 약손건강목동마사지",
+  "url": "https://xn--em4bv5e.com/",
+  "inLanguage": "ko-KR",
+  "dateModified": "2026-12-16",
+  "about": { "@type": "HealthAndBeautyBusiness", "name": "약손건강목동마사지" }
+}
+</script>
 </head>
 <body>
 
@@ -1770,8 +1843,30 @@
 </section>
 
 
-<!-- INFO -->
-<section class="info" id="info">
+<!-- FAQ (GEO) -->
+<section class="faq" id="faq">
+  <div class="section-inner">
+    <div class="section-title">
+      <div class="tag">자주 묻는 질문</div>
+      <h2>목동마사지 <span>자주 묻는 질문</span></h2>
+    </div>
+    <p class="section-desc">약손건강목동마사지를 처음 찾는 분들이 가장 많이 묻는 질문을 모았습니다</p>
+    <div class="faq-list">
+      <details class="faq-item"><summary><h3>약손건강목동마사지는 어디에 있나요?</h3></summary><p>서울 양천구 오목로 335, 3층(지번 목동 406-22)에 있습니다. 5호선 오목교역 1번 출구에서 왼쪽으로 40m, 편비어킹 호프 건물 3층으로 도보 1분 거리입니다.</p></details>
+      <details class="faq-item"><summary><h3>영업시간과 예약 방법이 궁금해요.</h3></summary><p>매일 오전 10시부터 밤 11시 50분까지 영업합니다. 예약제로 운영되니 네이버예약 또는 전화(010-9773-9507, 0507-1385-9507)로 미리 예약해 주세요.</p></details>
+      <details class="faq-item"><summary><h3>목동마사지 가격은 얼마인가요?</h3></summary><p>통증관리 60분 기준 회원가 60,000원(일반가 66,000원)부터 시작합니다. 인기 코스인 통증관리 전신+다리 90분은 회원가 80,000원, 아로마 후면 60분은 회원가 70,000원, VIP 피로회복 150분은 회원가 150,000원입니다.</p></details>
+      <details class="faq-item"><summary><h3>처음 방문하는데 어떤 코스가 좋을까요?</h3></summary><p>목·어깨가 자주 뭉치는 직장인이라면 통증관리 60분, 온몸이 무겁고 피곤하다면 통증관리 전신+다리 90분을 많이 선택하십니다. 붓기와 순환이 고민이라면 아로마 관리, 오래 서 있거나 걷는 분이라면 발관리가 포함된 코스를 추천합니다.</p></details>
+      <details class="faq-item"><summary><h3>가족이나 연인과 함께 받아도 되나요?</h3></summary><p>네. 전원 여성 관리사가 근무하는 건전 마사지샵으로 부모님, 자녀, 부부, 연인이 함께 많이 찾으십니다. 프라이빗한 1인실과 함께 받을 수 있는 3인실을 모두 갖추고 있습니다.</p></details>
+      <details class="faq-item"><summary><h3>압 세기나 집중 부위를 조절할 수 있나요?</h3></summary><p>방문 시 상담을 통해 아픈 부위, 집중 부위, 압의 세기를 정한 뒤 시작합니다. 마사지 중에도 관리사가 계속 확인하며 조절해 드립니다.</p></details>
+      <details class="faq-item"><summary><h3>수험생이나 무용 전공 학생도 받을 수 있나요?</h3></summary><p>네. 두통, 어깨 뭉침, 거북목, 하체 부종을 중점 관리하는 수험생 마사지 코스(60분·90분)가 있습니다. 무용·발레·체육처럼 몸을 많이 쓰는 학생들의 근육 피로와 종아리 통증도 집중 케어합니다.</p></details>
+      <details class="faq-item"><summary><h3>임산부나 출산 후에도 받을 수 있나요?</h3></summary><p>원장님이 직접 하는 산전 아로마 관리(60·90·120분)와 산후 아로마 관리(90·120분)가 있습니다. 상황에 맞춰 자세와 압을 조절하므로 전화로 예약하며 상태를 미리 말씀해 주세요.</p></details>
+      <details class="faq-item"><summary><h3>마사지 이용권을 선물할 수 있나요?</h3></summary><p>네. 마사지 이용권을 판매하고 있어 부모님, 수험생 자녀, 지인에게 건강을 선물하기 좋습니다. 자세한 내용은 전화로 문의해 주세요.</p></details>
+    </div>
+    <p class="faq-updated">최종 업데이트: 2026년 12월 16일 · 가격과 영업시간은 업데이트 날짜 기준입니다</p>
+  </div>
+</section>
+
+<!-- INFO --><section class="info" id="info">
   <div class="section-inner">
     <div class="section-title">
       <div class="tag">오시는 길 & 연락처</div>
